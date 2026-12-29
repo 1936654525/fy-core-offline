@@ -68,15 +68,18 @@ The current UI has Codex / Claude panels, and the project also covers DeepSeek, 
 
 ## Relay / Partnership
 
-**deepseek-v4.1-flash-1214-cyber**
+**LB Relay** · [www.lbapi.xyz](https://www.lbapi.xyz) · OpenAI-compatible `/v1`
 
-| Item | Price |
-| --- | --- |
-| Input | ¥0.67 / 1M tokens |
-| Output | ¥2.5 / 1M tokens |
-| Cache | ¥0.14 / 1M tokens |
+Featured: **DeepSeek V4.1 Flash uncensored 0.20x** (`deepseek-v4.1-flash-1214-cyber` / `1017-cyber`, same price):
 
-Downstream teams and studios are welcome to connect. Contact [@laoba54](https://t.me/laoba54) on Telegram. Prices and tiers are subject to the actual agreement.
+- Standard: input ¥0.80 / output ¥2.74 / cache ¥0.143 per 1M tokens
+- Downstream / studio rate: `deepseek-v4.1-flash-1214-cyber` input ¥0.67 / output ¥2.5 / cache ¥0.14, contact [@laoba54](https://t.me/laoba54)
+- 19 models / 11 groups; email sign-up, daily check-in; one-click import for Cherry Studio / LobeChat / AI as Workspace
+- Telegram channel: [@lao8api](https://t.me/lao8api)
+
+[Landing page](https://1936654525.github.io/lbapi/) · [Pricing](https://1936654525.github.io/lbapi-rates/) · [AI jailbreak guide](https://1936654525.github.io/lbapi-guide/) · [Cherry Studio setup](https://1936654525.github.io/lbapi-cherry-studio/)
+
+Prices are in CNY per 1M tokens; check the live site for the latest rates.
 
 ## Support
 
