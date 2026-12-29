@@ -72,18 +72,18 @@ FY Core Offline 是一个本地运行的 AI 客户端破甲工具：把 FY 的�
 
 ## 配套中转与合作
 
-**deepseek-v4.1-flash-1214-cyber**
+**LB中转站** · [www.lbapi.xyz](https://www.lbapi.xyz) · OpenAI 兼容 `/v1`
 
-| 计费项 | 价格 |
-| --- | --- |
-| 输入 | ¥0.67 / 1M tokens |
-| 输出 | ¥2.5 / 1M tokens |
-| 缓存 | ¥0.14 / 1M tokens |
+主推 **DeepSeek V4.1 Flash 无审查 0.20x**（`deepseek-v4.1-flash-1214-cyber` / `1017-cyber` 双版本同价）：
 
-欢迎下游、工作室来对接。
+- 标准档：输入 ¥0.80 / 输出 ¥2.74 / 缓存 ¥0.143（元 / 1M tokens）
+- 下游 / 工作室对接：`deepseek-v4.1-flash-1214-cyber` 输入 ¥0.67 / 输出 ¥2.5 / 缓存 ¥0.14，联系 [@laoba54](https://t.me/laoba54)
+- 19 个模型 / 11 个分组；支持邮箱注册、每日签到；Cherry Studio / LobeChat / AI as Workspace 一键导入
+- Telegram 频道：[@lao8api](https://t.me/lao8api)
 
-Telegram：[@laoba54](https://t.me/laoba54)  
-价格与档位以实际对接为准。
+[LB中转站主页](https://1936654525.github.io/lbapi/) · [价格表](https://1936654525.github.io/lbapi-rates/) · [AI 破甲指南](https://1936654525.github.io/lbapi-guide/) · [Cherry Studio 配置](https://1936654525.github.io/lbapi-cherry-studio/)
+
+价格以站内实际为准；缓存价需命中缓存。
 
 ## 支持项目
 
